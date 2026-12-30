@@ -1,45 +1,44 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
-
-    <ImageView
-        android:id="@+id/ivPhoto"
-        android:layout_width="507dp"
-        android:layout_height="1152dp"
-        android:layout_gravity="end"
-        android:contentDescription="@string/photo_description"
-        android:alpha="0.5"
-        android:background="@drawable/Isreal" />
+    android:orientation="vertical"
+    android:background="@drawable/isreal"
+    android:alpha="0.8"
+    android:padding="25dp"
+    android:gravity="center_horizontal">
 
 
     <TextView
-        android:layout_width="wrap_content"
+        android:id="@+id/messageTitle"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="5dp"
-        android:layout_marginBottom="20dp"
-        android:textSize="30sp"
-        android:textAlignment="center"
-        android:textColor="@color/black"
+        android:gravity="center"
         android:text="מתוך הכאב אנחנו בוחרים לזכור, לקוות ולצמוח מחדש"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.074" />
+        android:textColor="#203B55"
+        android:textStyle="bold"
+        android:textSize="25sp"/>
+
 
     <ImageView
-        android:id="@+id/ivPhoto"
-        android:layout_width="245dp"
-        android:layout_height="1004dp"
+        android:id="@+id/evitarPhoto"
+        android:layout_width="420dp"
+        android:layout_height="600dp"
+        android:layout_gravity="bottom"
         android:contentDescription="@string/photo_description"
-        android:src="@drawable/eviatar"
-        tools:layout_editor_absoluteX="70dp"
-        tools:layout_editor_absoluteY="30dp" />
+        android:src="@drawable/eviatar" />
+
+    <TextView
+        android:id="@+id/infoText"
+        android:layout_width="match_parent"
+        android:layout_height="282dp"
+        android:gravity="center"
+        android:text="אני בחרתי באביתר כי הוא גיבור, אמיץ והשראה בעייני. הוא נולד וגר בכפר סבא ותמיד היו שלטים וכרזות עליו כשהיה חטוף. כשהוא חזר הביתה לביתו אני ומשפחתי עמדו ונתנו לו את השמחה שמגיעה לו. ראיתי שהוא לא היה כמו שהיה לפני אבל ראו לו בעיניים את התקווה שהכל עוד ישתפר "
+        android:textColor="@color/black"
+        android:textSize="23sp"
+        android:textStyle="bold" />
 
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
